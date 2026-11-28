@@ -1,4 +1,9 @@
+.container{
+    display: flex;
+}
+
 .item1{
+    margin: 5px;
     padding: 5px;
     width: calc(33.33% - 10px);
     border: 1px solid;
@@ -8,8 +13,106 @@
 .item1 .header{
     text-align: center;
     padding: 5px;
+    font-size: 34px;
+    font-weight: bold;
+    color: orangered;
 }
+
 .item1 .price{
     text-align: center;
     padding: 5px;
+    color: red;
+    font-weight: bold;
+}
+
+.item1 .description{
+    padding: 5px;
+}
+
+.item1 .buy-button{
+    text-align: center;
+    font-size: 24px;
+    background-color: orange;
+    border: 2px dotted yellow;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+.item2{
+    margin: 5px;
+    padding: 5px;
+    width: calc(33.33% - 10px);
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+.item2 .header{
+    text-align: center;
+    padding: 5px;
+    font-size: 34px;
+    font-weight: bold;
+    color: darkgreen;
+}
+
+.item2 .price{
+    text-align: center;
+    padding: 5px;
+    color: greenyellow;
+    font-weight: bold;
+}
+
+.item2 .description{
+    padding: 5px;
+}
+
+.item2 .buy-button{
+    text-align: center;
+    font-size: 24px;
+    background-color: green;
+    border: 2px dotted lime;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+.item3{
+    margin: 5px;
+    padding: 5px;
+    width: calc(33.33% - 10px);
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+.item3 .header{
+    text-align: center;
+    padding: 5px;
+    font-size: 34px;
+    font-weight: bold;
+    color: purple;
+}
+
+.item3 .price{
+    text-align: center;
+    padding: 5px;
+    color: pink;
+    font-weight: bold;
+}
+
+.item3 .description{
+    padding: 5px;
+}
+
+.item3 .buy-button{
+    text-align: center;
+    font-size: 24px;
+    background-color: plum;
+    border: 2px dotted purple;
+    border-radius: 5px;
 }
