@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+}
+
+.html{
+    font-size: 12px;    
+}
+
+.container{
+    height: 150px;
+    background-color: brown;
+    font-size: 32px;
+}
+
+.container div{
+    background-color: yellow;
+    width: 50%;
+    height: 50%;
+}
+
+.relative-text{
+    font-size: 2em;
+}
