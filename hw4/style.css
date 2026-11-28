@@ -1,0 +1,15 @@
+.item1{
+    padding: 5px;
+    width: calc(33.33% - 10px);
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+.item1 .header{
+    text-align: center;
+    padding: 5px;
+}
+.item1 .price{
+    text-align: center;
+    padding: 5px;
+}
