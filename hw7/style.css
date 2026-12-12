@@ -1,0 +1,63 @@
+*{
+    text-align: center;
+}
+
+.header{
+    width: 25%;
+    height: 50px;
+    background-color: blue;
+    float: left;
+}
+.menu{
+    width: 75%;
+    height: 50px;
+    background-color: green;
+    float: left;
+}
+
+.hero{
+    width: 100%;
+    height: 200px;
+    background-color: red;
+    float: left;
+}
+
+.main{
+    width: 50%;
+    height: 100px;
+    background-color: yellow;
+    float: left;
+}
+
+.empty{
+    width: 25%;
+    height: 100px;
+    float: left;
+}
+
+.holder{
+    width: 25%;
+    height: 100px;
+    float: left;
+}
+
+.image{
+    width: 100%;
+    height: 50%;
+    background-color: purple;
+    float: left;
+}
+
+.extra{
+    width: 100%;
+    height: 50%;
+    background-color: pink;
+    float: left;
+}
+
+.banner{
+    width: 100%;
+    height: 50px;
+    background-color: orange;
+    float: left;
+}
