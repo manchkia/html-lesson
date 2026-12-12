@@ -1,0 +1,150 @@
+.container {
+    background-color: black;
+    height: 370px;
+    width: 400px;
+}
+
+.answer{
+    width: calc(100% - 20px);
+    height: 50px;
+    background-color: gray;
+    float: left;
+    text-align: right;
+    margin: 10px;
+}
+
+.ac{
+    width: calc(50% - 10px);
+    height: 50px;
+    background-color: blue;
+    float: left;
+    margin: 5px;
+}
+
+.divide{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: red;
+    float: left;
+    margin: 5px;
+}
+
+.multiply{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: green;
+    float: left;
+    margin: 5px;
+}
+
+.seven{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: yellow;
+    float: left;
+    margin: 5px;
+}
+
+.eight{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: orange;
+    float: left;
+    margin: 5px;
+}
+
+.nine{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: pink;
+    float: left;
+    margin: 5px;
+}
+
+.minus{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: purple;
+    float: left;
+    margin: 5px;
+}
+
+.four{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: brown;
+    float: left;
+    margin: 5px;
+}
+
+.five{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: lightgray;
+    float: left;
+    margin: 5px;
+}
+
+.six{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: darkgray;
+    float: left;
+    margin: 5px;
+}
+
+.plus{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: lightblue;
+    float: left;
+    margin: 5px;
+}
+
+.one{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: lightgreen;
+    float: left;
+    margin: 5px;
+}
+
+.two{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: lightpink;
+    float: left;
+    margin: 5px;
+}
+
+.three{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: lightyellow;
+    float: left;
+    margin: 5px;
+}
+
+.equals{
+    width: calc(25% - 10px);
+    height: 110px;
+    background-color: lightcoral;
+    float: right;
+    margin: 5px;
+}
+
+.zero{
+    width: calc(50% - 10px);
+    height: 50px;
+    background-color: lightseagreen;
+    float: left;
+    margin: 5px;
+}
+
+.dot{
+    width: calc(25% - 10px);
+    height: 50px;
+    background-color: lightsteelblue;
+    float: left;
+    margin: 5px;
+}
